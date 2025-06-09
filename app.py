@@ -2,7 +2,6 @@
 import os
 import json
 import pandas as pd
-from tqdm import tqdm
 import dash
 from dash import dcc, html, dash_table, callback_context
 from dash.dependencies import Input, Output, State
@@ -178,7 +177,7 @@ def load_analysis_data(data_directory):
         print(f"❌ ERROR: Cannot access directory contents. Check permissions and path.")
         return pd.DataFrame(columns=['source', 'country', 'rows', 'attachments'])
 
-    for filename in tqdm(source_files, desc="Analyzing source files"):
+    for filename in source_files:
         row_count = 0
         attachment_count = 0
         source_name = clean_agency_name(filename)
