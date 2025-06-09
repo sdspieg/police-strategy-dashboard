@@ -1,0 +1,877 @@
+[
+  {
+    "filename":"Subdomain_strategy_OR_strategic.jsonl",
+    "source":"Subdomain",
+    "country":"Other",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"Suffolk_police_uk_strategy_OR_strategic.jsonl",
+    "source":"Suffolk police uk",
+    "country":"United Kingdom",
+    "rows":89,
+    "attachments":22
+  },
+  {
+    "filename":"www_fbi_gov_strategy_OR_strategic.jsonl",
+    "source":"www.fbi.gov",
+    "country":"United States",
+    "rows":99,
+    "attachments":11
+  },
+  {
+    "filename":"acro_police_uk_strategy_OR_strategic.jsonl",
+    "source":"acro police uk",
+    "country":"United Kingdom",
+    "rows":5,
+    "attachments":0
+  },
+  {
+    "filename":"actionfraud_police_uk_strategy_OR_strategic.jsonl",
+    "source":"actionfraud police uk",
+    "country":"United Kingdom",
+    "rows":12,
+    "attachments":0
+  },
+  {
+    "filename":"admin_police_uk_strategy_OR_strategic.jsonl",
+    "source":"admin police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"askthe_police_uk_strategy_OR_strategic.jsonl",
+    "source":"askthe police uk",
+    "country":"United Kingdom",
+    "rows":8,
+    "attachments":1
+  },
+  {
+    "filename":"at_police_uk_strategy_OR_strategic.jsonl",
+    "source":"at police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"athena_police_uk_strategy_OR_strategic.jsonl",
+    "source":"athena police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"avonandsomerset_police_uk_strategy_OR_strategic.jsonl",
+    "source":"avonandsomerset police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":66
+  },
+  {
+    "filename":"www_dhs_gov_strategy_OR_strategic.jsonl",
+    "source":"www.dhs.gov",
+    "country":"United States",
+    "rows":98,
+    "attachments":113
+  },
+  {
+    "filename":"beatmorethanradio_police_uk_strategy_OR_strategic.jsonl",
+    "source":"beatmorethanradio police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"bedfordshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"bedfordshire police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"btp_police_uk_strategy_OR_strategic.jsonl",
+    "source":"btp police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":48
+  },
+  {
+    "filename":"www_secretservice_gov_strategy_OR_strategic.jsonl",
+    "source":"www.secretservice.gov",
+    "country":"United States",
+    "rows":99,
+    "attachments":13
+  },
+  {
+    "filename":"btpa_police_uk_strategy_OR_strategic.jsonl",
+    "source":"btpa police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":241
+  },
+  {
+    "filename":"www_cbp_gov_strategy_OR_strategic.jsonl",
+    "source":"www.cbp.gov",
+    "country":"United States",
+    "rows":99,
+    "attachments":41
+  },
+  {
+    "filename":"www_ice_gov_strategy_OR_strategic.jsonl",
+    "source":"www.ice.gov",
+    "country":"United States",
+    "rows":99,
+    "attachments":39
+  },
+  {
+    "filename":"cambs_police_uk_strategy_OR_strategic.jsonl",
+    "source":"cambs police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"ceop_police_uk_strategy_OR_strategic.jsonl",
+    "source":"ceop police uk",
+    "country":"United Kingdom",
+    "rows":3,
+    "attachments":0
+  },
+  {
+    "filename":"cheshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"cheshire police uk",
+    "country":"United Kingdom",
+    "rows":9,
+    "attachments":2
+  },
+  {
+    "filename":"cityoflondon_police_uk_strategy_OR_strategic.jsonl",
+    "source":"cityoflondon police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":28
+  },
+  {
+    "filename":"www_dea_gov_strategy_OR_strategic.jsonl",
+    "source":"www.dea.gov",
+    "country":"United States",
+    "rows":99,
+    "attachments":11
+  },
+  {
+    "filename":"cleveland_police_uk_strategy_OR_strategic.jsonl",
+    "source":"cleveland police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":41
+  },
+  {
+    "filename":"www_atf_gov_strategy_OR_strategic.jsonl",
+    "source":"www.atf.gov",
+    "country":"United States",
+    "rows":99,
+    "attachments":6
+  },
+  {
+    "filename":"cnc_police_uk_strategy_OR_strategic.jsonl",
+    "source":"cnc police uk",
+    "country":"United Kingdom",
+    "rows":8,
+    "attachments":8
+  },
+  {
+    "filename":"college_police_uk_strategy_OR_strategic.jsonl",
+    "source":"college police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":76
+  },
+  {
+    "filename":"www_usmarshals_gov_strategy_OR_strategic.jsonl",
+    "source":"www.usmarshals.gov",
+    "country":"United States",
+    "rows":72,
+    "attachments":39
+  },
+  {
+    "filename":"www_uscp_gov_strategy_OR_strategic.jsonl",
+    "source":"www.uscp.gov",
+    "country":"United States",
+    "rows":37,
+    "attachments":15
+  },
+  {
+    "filename":"counterterrorism_police_uk_strategy_OR_strategic.jsonl",
+    "source":"counterterrorism police uk",
+    "country":"United Kingdom",
+    "rows":100,
+    "attachments":33
+  },
+  {
+    "filename":"www_nps_gov_strategy_OR_strategic.jsonl",
+    "source":"www.nps.gov",
+    "country":"United States",
+    "rows":97,
+    "attachments":75
+  },
+  {
+    "filename":"cscv_police_uk_strategy_OR_strategic.jsonl",
+    "source":"cscv police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"cumbria_police_uk_strategy_OR_strategic.jsonl",
+    "source":"cumbria police uk",
+    "country":"United Kingdom",
+    "rows":81,
+    "attachments":41
+  },
+  {
+    "filename":"www_rcmp-grc_gc_ca_strat\u00e9gie_OR_strat\u00e9gique.jsonl",
+    "source":"www.rcmp-grc.gc.ca",
+    "country":"Canada",
+    "rows":99,
+    "attachments":4
+  },
+  {
+    "filename":"data_police_uk_strategy_OR_strategic.jsonl",
+    "source":"data police uk",
+    "country":"United Kingdom",
+    "rows":2,
+    "attachments":1
+  },
+  {
+    "filename":"dc_police_uk_strategy_OR_strategic.jsonl",
+    "source":"dc police uk",
+    "country":"United Kingdom",
+    "rows":15,
+    "attachments":0
+  },
+  {
+    "filename":"derbyshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"derbyshire police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":54
+  },
+  {
+    "filename":"www_cbsa-asfc_gc_ca_strat\u00e9gie_OR_strat\u00e9gique.jsonl",
+    "source":"www.cbsa-asfc.gc.ca",
+    "country":"Canada",
+    "rows":99,
+    "attachments":3
+  },
+  {
+    "filename":"www_tps_ca_strat\u00e9gie_OR_strat\u00e9gique.jsonl",
+    "source":"www.tps.ca",
+    "country":"Other",
+    "rows":1,
+    "attachments":0
+  },
+  {
+    "filename":"vpd_ca_strat\u00e9gie_OR_strat\u00e9gique.jsonl",
+    "source":"vpd ca",
+    "country":"Other",
+    "rows":1,
+    "attachments":0
+  },
+  {
+    "filename":"spvm_qc_ca_strat\u00e9gie_OR_strat\u00e9gique.jsonl",
+    "source":"spvm qc ca",
+    "country":"Other",
+    "rows":99,
+    "attachments":9
+  },
+  {
+    "filename":"devon-cornwall_police_uk_strategy_OR_strategic.jsonl",
+    "source":"devon-cornwall police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":205
+  },
+  {
+    "filename":"www_gob_mx_estrategia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.gob.mx",
+    "country":"Mexico",
+    "rows":99,
+    "attachments":17
+  },
+  {
+    "filename":"dors_police_uk_strategy_OR_strategic.jsonl",
+    "source":"dors police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"dorset_police_uk_strategy_OR_strategic.jsonl",
+    "source":"dorset police uk",
+    "country":"United Kingdom",
+    "rows":9,
+    "attachments":0
+  },
+  {
+    "filename":"durham_police_uk_strategy_OR_strategic.jsonl",
+    "source":"durham police uk",
+    "country":"United Kingdom",
+    "rows":54,
+    "attachments":9
+  },
+  {
+    "filename":"dyfed-powys_police_uk_strategy_OR_strategic.jsonl",
+    "source":"dyfed-powys police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":45
+  },
+  {
+    "filename":"www_ssc_cdmx_gob_mx_estrategia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.ssc.cdmx.gob.mx",
+    "country":"Mexico",
+    "rows":92,
+    "attachments":57
+  },
+  {
+    "filename":"ecis_police_uk_strategy_OR_strategic.jsonl",
+    "source":"ecis police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"essex_police_uk_strategy_OR_strategic.jsonl",
+    "source":"essex police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":17
+  },
+  {
+    "filename":"www_pf_gov_br_estrat\u00e9gia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.pf.gov.br",
+    "country":"Brazil",
+    "rows":4,
+    "attachments":0
+  },
+  {
+    "filename":"www_policiamilitar_sp_gov_br_estrat\u00e9gia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.policiamilitar.sp.gov.br",
+    "country":"Brazil",
+    "rows":10,
+    "attachments":0
+  },
+  {
+    "filename":"fmit_police_uk_strategy_OR_strategic.jsonl",
+    "source":"fmit police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"gloucestershire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"gloucestershire police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":17
+  },
+  {
+    "filename":"www_argentina_gob_ar_estrategia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.argentina.gob.ar",
+    "country":"Argentina",
+    "rows":99,
+    "attachments":134
+  },
+  {
+    "filename":"gmp_police_uk_strategy_OR_strategic.jsonl",
+    "source":"gmp police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":3
+  },
+  {
+    "filename":"gwent_police_uk_strategy_OR_strategic.jsonl",
+    "source":"gwent police uk",
+    "country":"United Kingdom",
+    "rows":77,
+    "attachments":19
+  },
+  {
+    "filename":"hampshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"hampshire police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":49
+  },
+  {
+    "filename":"www_buenosaires_gob_ar_estrategia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.buenosaires.gob.ar",
+    "country":"Argentina",
+    "rows":99,
+    "attachments":0
+  },
+  {
+    "filename":"heddlu-gogledd-cymru_police_uk_strategy_OR_strategic.jsonl",
+    "source":"heddlu-gogledd-cymru police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"herts_police_uk_strategy_OR_strategic.jsonl",
+    "source":"herts police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":8
+  },
+  {
+    "filename":"www_policia_gov_co_estrategia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.policia.gov.co",
+    "country":"Colombia",
+    "rows":99,
+    "attachments":5
+  },
+  {
+    "filename":"humberside_police_uk_strategy_OR_strategic.jsonl",
+    "source":"humberside police uk",
+    "country":"United Kingdom",
+    "rows":63,
+    "attachments":28
+  },
+  {
+    "filename":"www_carabineros_cl_estrategia_OR_estrat\u00e9gico.jsonl",
+    "source":"www.carabineros.cl",
+    "country":"Chile",
+    "rows":99,
+    "attachments":0
+  },
+  {
+    "filename":"ict_police_uk_strategy_OR_strategic.jsonl",
+    "source":"ict police uk",
+    "country":"United Kingdom",
+    "rows":2,
+    "attachments":3
+  },
+  {
+    "filename":"jersey_police_uk_strategy_OR_strategic.jsonl",
+    "source":"jersey police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"kent_police_uk_strategy_OR_strategic.jsonl",
+    "source":"kent police uk",
+    "country":"United Kingdom",
+    "rows":98,
+    "attachments":17
+  },
+  {
+    "filename":"www_police_uk_strategy_OR_strategic.jsonl",
+    "source":"www.police.uk",
+    "country":"United Kingdom",
+    "rows":66,
+    "attachments":23
+  },
+  {
+    "filename":"keyregister_police_uk_strategy_OR_strategic.jsonl",
+    "source":"keyregister police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"lancashire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"lancashire police uk",
+    "country":"United Kingdom",
+    "rows":52,
+    "attachments":20
+  },
+  {
+    "filename":"leadbeyond_police_uk_strategy_OR_strategic.jsonl",
+    "source":"leadbeyond police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"leics_police_uk_strategy_OR_strategic.jsonl",
+    "source":"leics police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":37
+  },
+  {
+    "filename":"poliisi_fi_strategia_OR_strateginen.jsonl",
+    "source":"poliisi fi",
+    "country":"Finland",
+    "rows":79,
+    "attachments":2
+  },
+  {
+    "filename":"politi_dk_strategi_OR_strategisk.jsonl",
+    "source":"politi dk",
+    "country":"Denmark",
+    "rows":99,
+    "attachments":0
+  },
+  {
+    "filename":"lincs_police_uk_strategy_OR_strategic.jsonl",
+    "source":"lincs police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":48
+  },
+  {
+    "filename":"merseyside_police_uk_strategy_OR_strategic.jsonl",
+    "source":"merseyside police uk",
+    "country":"United Kingdom",
+    "rows":9,
+    "attachments":6
+  },
+  {
+    "filename":"met_police_uk_strategy_OR_strategic.jsonl",
+    "source":"met police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":29
+  },
+  {
+    "filename":"www_police-nationale_interieur_gouv_fr_strat\u00e9gie_OR_strat\u00e9gique.jsonl",
+    "source":"www.police-nationale.interieur.gouv.fr",
+    "country":"France",
+    "rows":28,
+    "attachments":0
+  },
+  {
+    "filename":"www_bundespolizei_de_Strategie_OR_strategisch.jsonl",
+    "source":"www.bundespolizei.de",
+    "country":"Germany",
+    "rows":37,
+    "attachments":0
+  },
+  {
+    "filename":"www_bka_de_Strategie_OR_strategisch.jsonl",
+    "source":"www.bka.de",
+    "country":"Germany",
+    "rows":71,
+    "attachments":0
+  },
+  {
+    "filename":"navcis_police_uk_strategy_OR_strategic.jsonl",
+    "source":"navcis police uk",
+    "country":"United Kingdom",
+    "rows":6,
+    "attachments":1
+  },
+  {
+    "filename":"nbcc_police_uk_strategy_OR_strategic.jsonl",
+    "source":"nbcc police uk",
+    "country":"United Kingdom",
+    "rows":58,
+    "attachments":26
+  },
+  {
+    "filename":"nfcrc_police_uk_strategy_OR_strategic.jsonl",
+    "source":"nfcrc police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"norfolk_police_uk_strategy_OR_strategic.jsonl",
+    "source":"norfolk police uk",
+    "country":"United Kingdom",
+    "rows":73,
+    "attachments":41
+  },
+  {
+    "filename":"www_poliziadistato_it_strategia_OR_strategico.jsonl",
+    "source":"www.poliziadistato.it",
+    "country":"Italy",
+    "rows":99,
+    "attachments":11
+  },
+  {
+    "filename":"north-wales_police_uk_strategy_OR_strategic.jsonl",
+    "source":"north-wales police uk",
+    "country":"United Kingdom",
+    "rows":2,
+    "attachments":0
+  },
+  {
+    "filename":"northants_police_uk_strategy_OR_strategic.jsonl",
+    "source":"northants police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":48
+  },
+  {
+    "filename":"www_politie_nl_strategie_OR_strategisch.jsonl",
+    "source":"www.politie.nl",
+    "country":"Netherlands",
+    "rows":99,
+    "attachments":9
+  },
+  {
+    "filename":"www_politie_be_strategie_OR_strategisch.jsonl",
+    "source":"www.politie.be",
+    "country":"Belgium",
+    "rows":10,
+    "attachments":0
+  },
+  {
+    "filename":"northeastctu_police_uk_strategy_OR_strategic.jsonl",
+    "source":"northeastctu police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"northumbria_police_uk_strategy_OR_strategic.jsonl",
+    "source":"northumbria police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":67
+  },
+  {
+    "filename":"www_npa_go_jp_strategy_OR_strategic.jsonl",
+    "source":"www.npa.go.jp",
+    "country":"Japan",
+    "rows":100,
+    "attachments":95
+  },
+  {
+    "filename":"www_police_go_kr_\uc804\ub7b5_OR_\uc804\ub7b5\uc801.jsonl",
+    "source":"www.police.go.kr",
+    "country":"South Korea",
+    "rows":99,
+    "attachments":0
+  },
+  {
+    "filename":"northyorkshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"northyorkshire police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":16
+  },
+  {
+    "filename":"nottinghamshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"nottinghamshire police uk",
+    "country":"United Kingdom",
+    "rows":77,
+    "attachments":2
+  },
+  {
+    "filename":"www_mps_gov_cn_\u7b56\u7565_OR_\u7b56\u7565\u6027.jsonl",
+    "source":"www.mps.gov.cn",
+    "country":"China",
+    "rows":10,
+    "attachments":0
+  },
+  {
+    "filename":"www_police_gov_hk_strategy_OR_strategic.jsonl",
+    "source":"www.police.gov.hk",
+    "country":"Hong Kong",
+    "rows":99,
+    "attachments":6
+  },
+  {
+    "filename":"npas_police_uk_strategy_OR_strategic.jsonl",
+    "source":"npas police uk",
+    "country":"United Kingdom",
+    "rows":40,
+    "attachments":6
+  },
+  {
+    "filename":"www_police_gov_sg_strategy_OR_strategic.jsonl",
+    "source":"www.police.gov.sg",
+    "country":"Singapore",
+    "rows":99,
+    "attachments":1
+  },
+  {
+    "filename":"nwcu_police_uk_strategy_OR_strategic.jsonl",
+    "source":"nwcu police uk",
+    "country":"United Kingdom",
+    "rows":78,
+    "attachments":55
+  },
+  {
+    "filename":"nwrocu_police_uk_strategy_OR_strategic.jsonl",
+    "source":"nwrocu police uk",
+    "country":"United Kingdom",
+    "rows":3,
+    "attachments":0
+  },
+  {
+    "filename":"psni_police_uk_strategy_OR_strategic.jsonl",
+    "source":"psni police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":238
+  },
+  {
+    "filename":"www_police_gov_il_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9\u05d4_OR_\u05d0\u05e1\u05d8\u05e8\u05d8\u05d2\u05d9.jsonl",
+    "source":"www.police.gov.il",
+    "country":"Israel",
+    "rows":9,
+    "attachments":0
+  },
+  {
+    "filename":"www_saps_gov_za_strategy_OR_strategic.jsonl",
+    "source":"www.saps.gov.za",
+    "country":"South Africa",
+    "rows":99,
+    "attachments":43
+  },
+  {
+    "filename":"report_police_uk_strategy_OR_strategic.jsonl",
+    "source":"report police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"roadsafety_police_uk_strategy_OR_strategic.jsonl",
+    "source":"roadsafety police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"scotland_police_uk_strategy_OR_strategic.jsonl",
+    "source":"scotland police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":105
+  },
+  {
+    "filename":"www_npf_gov_ng_strateji_OR_stratejik.jsonl",
+    "source":"www.npf.gov.ng",
+    "country":"Nigeria",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"www_nationalpolice_go_ke_strategy_OR_strategic.jsonl",
+    "source":"www.nationalpolice.go.ke",
+    "country":"Kenya",
+    "rows":99,
+    "attachments":31
+  },
+  {
+    "filename":"sebp_police_uk_strategy_OR_strategic.jsonl",
+    "source":"sebp police uk",
+    "country":"United Kingdom",
+    "rows":4,
+    "attachments":1
+  },
+  {
+    "filename":"serocu_police_uk_strategy_OR_strategic.jsonl",
+    "source":"serocu police uk",
+    "country":"United Kingdom",
+    "rows":10,
+    "attachments":0
+  },
+  {
+    "filename":"south-wales_police_uk_strategy_OR_strategic.jsonl",
+    "source":"south-wales police uk",
+    "country":"United Kingdom",
+    "rows":44,
+    "attachments":5
+  },
+  {
+    "filename":"southyorks_police_uk_strategy_OR_strategic.jsonl",
+    "source":"southyorks police uk",
+    "country":"United Kingdom",
+    "rows":1,
+    "attachments":0
+  },
+  {
+    "filename":"southyorkshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"southyorkshire police uk",
+    "country":"United Kingdom",
+    "rows":26,
+    "attachments":11
+  },
+  {
+    "filename":"www_afp_gov_au_strategy_OR_strategic.jsonl",
+    "source":"www.afp.gov.au",
+    "country":"Australia",
+    "rows":1,
+    "attachments":0
+  },
+  {
+    "filename":"spa_police_uk_strategy_OR_strategic.jsonl",
+    "source":"spa police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":86
+  },
+  {
+    "filename":"www_police_nsw_gov_au_strategy_OR_strategic.jsonl",
+    "source":"www.police.nsw.gov.au",
+    "country":"Australia",
+    "rows":99,
+    "attachments":119
+  },
+  {
+    "filename":"staffordshire_police_uk_strategy_OR_strategic.jsonl",
+    "source":"staffordshire police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":56
+  },
+  {
+    "filename":"www_police_vic_gov_au_strategy_OR_strategic.jsonl",
+    "source":"www.police.vic.gov.au",
+    "country":"Australia",
+    "rows":99,
+    "attachments":95
+  },
+  {
+    "filename":"standards_police_uk_strategy_OR_strategic.jsonl",
+    "source":"standards police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"strathclyde_police_uk_strategy_OR_strategic.jsonl",
+    "source":"strathclyde police uk",
+    "country":"United Kingdom",
+    "rows":0,
+    "attachments":0
+  },
+  {
+    "filename":"surrey_police_uk_strategy_OR_strategic.jsonl",
+    "source":"surrey police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":58
+  },
+  {
+    "filename":"sussex_police_uk_strategy_OR_strategic.jsonl",
+    "source":"sussex police uk",
+    "country":"United Kingdom",
+    "rows":99,
+    "attachments":33
+  },
+  {
+    "filename":"www_police_govt_nz_strategy_OR_strategic.jsonl",
+    "source":"www.police.govt.nz",
+    "country":"United States",
+    "rows":91,
+    "attachments":72
+  },
+  {
+    "filename":"thamesvalley_police_uk_strategy_OR_strategic.jsonl",
+    "source":"thamesvalley police uk",
+    "country":"United Kingdom",
+    "rows":25,
+    "attachments":6
+  }
+]
